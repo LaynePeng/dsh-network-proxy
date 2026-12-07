@@ -1,0 +1,47 @@
+{
+  "name": "dsh-network-proxy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH 出网代理：按出网面（LLM / 搜索 / MCP / 市场 / 网页抓取 / 子进程）分别选择走代理还是直连，支持带凭据的代理地址与自定义 CA 证书",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.18.0 || >=3.19.0-alpha.0 <4.0.0",
+    "undici": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=22.13.0",
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "proxy",
+    "network"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}

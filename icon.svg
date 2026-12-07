@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Network proxy">
+  <defs>
+    <linearGradient id="np-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b8ef0"/>
+      <stop offset="1" stop-color="#1b57c4"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#np-bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-linecap="round">
+    <circle cx="32" cy="32" r="15" stroke-width="2.4"/>
+    <path d="M17.6 26.5h28.8M17.6 37.5h28.8" stroke-width="1.4" opacity="0.7"/>
+    <path d="M32 17c4.4 4.4 6.6 9.7 6.6 15s-2.2 10.6-6.6 15c-4.4-4.4-6.6-9.7-6.6-15S27.6 21.4 32 17z" stroke-width="1.4" opacity="0.7"/>
+  </g>
+  <g fill="none" stroke="#ffd166" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M38.5 50.5L52 37"/>
+    <path d="M43.4 36.6l8.9-.4-.4 8.9"/>
+  </g>
+</svg>

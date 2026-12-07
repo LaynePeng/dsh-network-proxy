@@ -1,0 +1,8 @@
+# dsh-network-proxy 的 bundle 行。
+#
+# id 同时是设置页命名空间（客户端 `ctx.configForms.get('network-proxy')`）和 form
+# 的 revision 键，改名要连同 client.js 的 NS 一起改。
+- insert:
+    - id: network-proxy
+      name: dsh-network-proxy
+      config: {}

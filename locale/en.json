@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Network proxy",
+    "description": "Routes each DSH network surface — LLM API calls, web search, MCP servers, plugin market downloads, web fetch, and child processes — through a proxy or directly, per surface. The proxy URL accepts http://user:pass@host:8080 (credentials with special characters need no manual encoding) and socks5://; hosts in the bypass list always stay direct; a corporate MITM root certificate can be imported for both the proxy route and child processes. With the master switch off, the plugin changes nothing about how DSH reaches the network. Where: Settings → Network proxy; the model can check state with the netproxy tool.",
+    "detail": "docs/DETAIL.md"
+  }
+}
