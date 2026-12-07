@@ -1,0 +1,30 @@
+dsh-network-proxy
+Copyright 2026 Layne Peng
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+--------------------------------------------------------------------------------
+
+This product includes software developed as part of lite-work
+(https://github.com/LaynePeng/lite-work), licensed under the Apache
+License, Version 2.0.
+
+出网面（scope）划分、代理地址归一化（含凭据 percent-encode 与其幂等性）、
+子进程环境变量注入这三处的口径与测试用例源自该项目的 litework/core/proxy.py。
+DSH 侧的宿主集成（进程级 undici dispatcher 接管、按目标主机分流、自定义 CA
+走 CONNECT 隧道、设置页与诊断端点）为本项目实现。
+
+灵感来源（未拷贝代码）：@deepseek-ai/dsh-http-proxy（MIT）用「装一个进程级
+undici dispatcher，在 Agent 的 per-origin factory 里决定走 ProxyAgent 还是直连」
+覆盖所有走 globalThis.fetch 的出网面；本项目沿用这一机制，但把「全进程一刀切」
+换成按出网面分流，并补上自定义 CA 与诊断面。

@@ -98,3 +98,12 @@ ELECTRON_RUN_AS_NODE=1 "$DSH_NODE_EXECUTABLE" \
 
 `@deepseek-ai/schemastery` 与 `undici` 是 **peerDependency**：DSH 的 linked-plugin
 解析器会把这类裸包路由到宿主安装目录，所以本包不打包它们，也不写死路径。
+
+## License
+
+Apache-2.0，见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
+
+NOTICE 里写清了两处来源：出网面划分、代理地址归一化（含凭据编码的幂等性）、子进程
+环境变量注入的口径与用例来自 [lite-work](https://github.com/LaynePeng/lite-work) 的
+`litework/core/proxy.py`；「装一个进程级 undici dispatcher、在 per-origin factory 里
+分流」这套机制沿用 `@deepseek-ai/dsh-http-proxy`（MIT）的思路（未拷贝代码）。

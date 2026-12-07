@@ -1,9 +1,15 @@
 {
   "name": "dsh-network-proxy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "DSH 出网代理：按出网面（LLM / 搜索 / MCP / 市场 / 网页抓取 / 子进程）分别选择走代理还是直连，支持带凭据的代理地址与自定义 CA 证书",
+  "license": "Apache-2.0",
+  "author": "Layne Peng <appamail@hotmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LaynePeng/dsh-network-proxy.git"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -17,7 +23,9 @@
     "cordis.patch.yml",
     "locale/*.json",
     "docs",
-    "icon.svg"
+    "icon.svg",
+    "LICENSE",
+    "NOTICE"
   ],
   "peerDependencies": {
     "@deepseek-ai/schemastery": "^3.18.0 || >=3.19.0-alpha.0 <4.0.0",
